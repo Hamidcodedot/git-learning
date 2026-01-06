@@ -8,9 +8,6 @@ for i in range(len(nums)):
 print("Learning Git professionally")
 print("This change is inside feature branch")
 
-<<<<<<< HEAD
 
 print("Version from branch 1")
-=======
 print("Version from branch 2")
->>>>>>> conflict-2
